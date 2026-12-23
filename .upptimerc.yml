@@ -19,6 +19,15 @@ sites:
   - name: Stasho API verified frontends signer
     url: https://api.stasho.xyz/api/health
     __dangerous__body_down_if_text_missing: '"vf":{"address":"9NW8Q41TLccp4uMAD6Nd5bLR11smCHUTZy9uDdbTUfps","balanceOk":true}'
+  - name: Stasho API records log
+    url: https://api.stasho.xyz/api/health
+    __dangerous__body_down_if_text_missing: '"recordsLog":{"open":true'
+  - name: Stasho API records log signer
+    url: https://api.stasho.xyz/api/health
+    __dangerous__body_down_if_text_missing: '"signer":{"address":"CNgixBmYq1JA2wGp1yEAK1Wg7WX7ecKZ4uHg32WueyrQ","balanceOk":true}'
+  - name: Stasho API records log writes
+    url: https://api.stasho.xyz/api/health
+    __dangerous__body_down_if_text_missing: '"hold":{"held":false'
   - name: Verified frontends monitor
     url: $VF_MONITOR_URL
     __dangerous__body_down_if_text_missing: '"ok":true'
